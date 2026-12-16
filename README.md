@@ -27,7 +27,11 @@ This project analyses a year of online retail transactions (541,909 rows, Dec 20
 | `models/product_recommendations.json` | Top 10 similar products for each of 3,860 products |
 | `requirements.txt` | Python packages for the app |
 
-## Run the app
+## Live app
+
+👉 **https://shopper-spectrum-shaurya.streamlit.app**
+
+## Run the app locally
 
 ```bash
 pip install -r requirements.txt
